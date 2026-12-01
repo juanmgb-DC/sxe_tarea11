@@ -1,5 +1,4 @@
 
-NOTA: Te deje una anotación en la tarea y es que al hacer el git push de VSCode a GitHub me borró el Readme.md que tenía ya creado en el proyecto. Y las capturas no las tengo en casa, mañana de mañana lo modifico, lo demas está todo.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
